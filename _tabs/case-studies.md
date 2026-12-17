@@ -10,7 +10,7 @@ Practical investigations in Linux, Windows, and security. Each report explains t
 
 Browse by [category]({{ '/categories/' | relative_url }}), [technical topic]({{ '/tags/' | relative_url }}), or [date]({{ '/archives/' | relative_url }}).
 
-{% assign cases = site.posts | where: 'case_study', true | sort: 'date' | reverse %}
+{% assign cases = site.posts | where: 'case_study', true %}
 
 **{{ cases.size }} case studies · Newest first**
 
