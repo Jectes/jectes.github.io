@@ -1,11 +1,3 @@
-# Public professional contact links.
+# Public contact link shown in the sidebar.
 - type: github
   icon: "fab fa-github"
-
-- type: linkedin
-  icon: "fab fa-linkedin"
-  url: "https://www.linkedin.com/in/joseph-gonzalez-551671186/"
-
-- type: rss
-  icon: "fas fa-rss"
-  noblank: true
