@@ -6,7 +6,7 @@ permalink: /case-studies/
 toc: false
 ---
 
-Practical investigations in Linux, Windows, and security. Each report explains the problem, the decisions I made, the evidence I collected, and the result I verified.
+Practical investigations in Linux, Windows, SQL, and security. Each report explains the problem, the decisions I made, the evidence I collected, and the result I verified.
 
 Browse by [category]({{ '/categories/' | relative_url }}), [technical topic]({{ '/tags/' | relative_url }}), or [date]({{ '/archives/' | relative_url }}).
 
@@ -14,7 +14,7 @@ Browse by [category]({{ '/categories/' | relative_url }}), [technical topic]({{ 
 
 **{{ cases.size }} case studies · Newest first**
 
-<p class="case-date-note">Dates use the recorded incident date when available. Otherwise, they use the first commit of the case in its source repository, displayed in America/New_York time. Each report identifies its date source.</p>
+<p class="case-date-note">Dates use the recorded incident or lab date when available. Otherwise, they use the first commit of the case in its source repository, displayed in America/New_York time. Each report identifies its date source.</p>
 
 <div class="case-study-list">
 {% for study in cases %}
@@ -34,6 +34,7 @@ Browse by [category]({{ '/categories/' | relative_url }}), [technical topic]({{ 
 ## What these studies demonstrate
 
 - **Systems troubleshooting:** interpreting mount state, service failures, graphics drivers, and boot configuration.
+- **SQL reporting** — Checking how joins affect row counts and totals in a reservation report.
 - **Verification:** checking access, encryption protection, display output, and the limits of a successful session.
 - **Security analysis:** comparing browser behavior, permissions, and application evidence with what the receiver records.
 - **Technical documentation:** preserving commands and evidence, explaining decisions, and identifying tests that remain open.
